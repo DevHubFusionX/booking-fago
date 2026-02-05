@@ -4,8 +4,8 @@
   "description": "Modern hotel booking website",
   "main": "backend/server.js",
   "scripts": {
-    "start": "node backend/server.js",
-    "dev": "nodemon backend/server.js",
+    "start": "node init && node backend/server.js",
+    "dev": "node init && nodemon backend/server.js",
     "test-db": "node test-db.js",
     "reseed-hotels": "node reseed-hotels.js"
   },
